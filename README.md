@@ -112,7 +112,7 @@ npm run start
 
 ## Lisensi
 
-Proyek ini belum menyertakan file lisensi.
+Proyek ini berlisensi MIT. Lihat berkas [LICENSE](LICENSE).
 
 ## Penulis
 
